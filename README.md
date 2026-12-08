@@ -17,6 +17,18 @@ Constraint programming, integer/linear programming and solver-independent modell
 - [OR-Tools](https://developers.google.com/optimization/) — CP-SAT and optimization modeling from Google.
 - [HiGHS](https://highs.dev/) — High-performance linear, mixed integer and quadratic optimization.
 
+## Arithmetic and finite-domain solvers
+
+Resource review, 8 December 2026.
+
+- [Alt-Ergo](https://github.com/OCamlPro/alt-ergo) — Inspect verification conditions handled by this SMT solver and the input language used by the producing verifier.
+- [QEPCAD B](https://www.usna.edu/Users/cs/wcbrown/qepcad/B/WhatisQEPCAD.html) — Use quantifier elimination over real polynomials to compare a quantified formula with its quantifier-free result.
+- [Redlog](https://www.redlog.eu/) — Find the REDUCE package for computational logic and select the mathematical domain before following a quantifier-elimination example.
+- [dReal](https://github.com/dreal/dreal4) — Read the solver's delta-complete decision semantics before interpreting a delta-satisfiable answer for nonlinear real constraints.
+- [OpenSMT](https://github.com/usi-verification-and-security/opensmt) — Inspect the supported theories and interpolation options before selecting an SMT-LIB example.
+- [SMT-RAT](https://github.com/ths-rwth/smtrat) — Follow how the modular solver combines strategies for real arithmetic and note which decision procedure a configuration selects.
+- [Chuffed](https://github.com/chuffed/chuffed) — Select Chuffed as a MiniZinc backend and inspect how lazy clause generation is used during finite-domain search.
+
 ## Benchmark, examples and community paths
 
 - [Gecode](https://github.com/Gecode/gecode) — Constraint programming toolkit and modeling examples.
